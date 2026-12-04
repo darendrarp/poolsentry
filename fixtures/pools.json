@@ -1,0 +1,389 @@
+{
+  "data": [
+    {
+      "id": "ALPHAPool1111111111111111111111111111111111111",
+      "type": "pool",
+      "attributes": {
+        "name": "ALPHA / SOL",
+        "address": "ALPHAPool1111111111111111111111111111111111111",
+        "reserve_in_usd": "250000",
+        "fdv_usd": "900000",
+        "volume_usd": {
+          "h24": "180000"
+        },
+        "transactions": {
+          "h24": {
+            "buys": 520,
+            "sells": 380
+          }
+        },
+        "price_change_percentage": {
+          "h1": "12.4",
+          "h24": "45.0"
+        },
+        "pool_created_at": "2026-12-04T04:00:00Z"
+      },
+      "relationships": {
+        "base_token": {
+          "data": {
+            "id": "ALPHAMint111111111111111111111111111111111111",
+            "type": "token"
+          }
+        },
+        "dex": {
+          "data": {
+            "id": "raydium",
+            "type": "dex"
+          }
+        }
+      }
+    },
+    {
+      "id": "BETAPool1111111111111111111111111111111111111",
+      "type": "pool",
+      "attributes": {
+        "name": "BETA / SOL",
+        "address": "BETAPool1111111111111111111111111111111111111",
+        "reserve_in_usd": "45000",
+        "fdv_usd": "400000",
+        "volume_usd": {
+          "h24": "30000"
+        },
+        "transactions": {
+          "h24": {
+            "buys": 130,
+            "sells": 90
+          }
+        },
+        "price_change_percentage": {
+          "h1": "-5.0",
+          "h24": "20.0"
+        },
+        "pool_created_at": "2026-12-03T14:00:00Z"
+      },
+      "relationships": {
+        "base_token": {
+          "data": {
+            "id": "BETAMint111111111111111111111111111111111111",
+            "type": "token"
+          }
+        },
+        "dex": {
+          "data": {
+            "id": "raydium",
+            "type": "dex"
+          }
+        }
+      }
+    },
+    {
+      "id": "GAMMAPool1111111111111111111111111111111111111",
+      "type": "pool",
+      "attributes": {
+        "name": "GAMMA / SOL",
+        "address": "GAMMAPool1111111111111111111111111111111111111",
+        "reserve_in_usd": "120000",
+        "fdv_usd": "600000",
+        "volume_usd": {
+          "h24": "90000"
+        },
+        "transactions": {
+          "h24": {
+            "buys": 300,
+            "sells": 210
+          }
+        },
+        "price_change_percentage": {
+          "h1": "8.0",
+          "h24": "30.0"
+        },
+        "pool_created_at": "2026-12-04T06:30:00Z"
+      },
+      "relationships": {
+        "base_token": {
+          "data": {
+            "id": "GAMMAMint111111111111111111111111111111111111",
+            "type": "token"
+          }
+        },
+        "dex": {
+          "data": {
+            "id": "raydium",
+            "type": "dex"
+          }
+        }
+      }
+    },
+    {
+      "id": "DELTAPool1111111111111111111111111111111111111",
+      "type": "pool",
+      "attributes": {
+        "name": "DELTA / SOL",
+        "address": "DELTAPool1111111111111111111111111111111111111",
+        "reserve_in_usd": "2000",
+        "fdv_usd": "50000",
+        "volume_usd": {
+          "h24": "1500"
+        },
+        "transactions": {
+          "h24": {
+            "buys": 20,
+            "sells": 12
+          }
+        },
+        "price_change_percentage": {
+          "h1": "3.0",
+          "h24": "9.0"
+        },
+        "pool_created_at": "2026-12-04T08:00:00Z"
+      },
+      "relationships": {
+        "base_token": {
+          "data": {
+            "id": "DELTAMint111111111111111111111111111111111111",
+            "type": "token"
+          }
+        },
+        "dex": {
+          "data": {
+            "id": "raydium",
+            "type": "dex"
+          }
+        }
+      }
+    },
+    {
+      "id": "EPSIPool1111111111111111111111111111111111111",
+      "type": "pool",
+      "attributes": {
+        "name": "EPSI / SOL",
+        "address": "EPSIPool1111111111111111111111111111111111111",
+        "reserve_in_usd": "30000",
+        "fdv_usd": "2400000",
+        "volume_usd": {
+          "h24": "25000"
+        },
+        "transactions": {
+          "h24": {
+            "buys": 150,
+            "sells": 110
+          }
+        },
+        "price_change_percentage": {
+          "h1": "15.0",
+          "h24": "60.0"
+        },
+        "pool_created_at": "2026-12-04T02:00:00Z"
+      },
+      "relationships": {
+        "base_token": {
+          "data": {
+            "id": "EPSIMint111111111111111111111111111111111111",
+            "type": "token"
+          }
+        },
+        "dex": {
+          "data": {
+            "id": "raydium",
+            "type": "dex"
+          }
+        }
+      }
+    },
+    {
+      "id": "ZETAPool1111111111111111111111111111111111111",
+      "type": "pool",
+      "attributes": {
+        "name": "ZETA / SOL",
+        "address": "ZETAPool1111111111111111111111111111111111111",
+        "reserve_in_usd": "80000",
+        "fdv_usd": "500000",
+        "volume_usd": {
+          "h24": "60000"
+        },
+        "transactions": {
+          "h24": {
+            "buys": 240,
+            "sells": 180
+          }
+        },
+        "price_change_percentage": {
+          "h1": "-2.0",
+          "h24": "12.0"
+        },
+        "pool_created_at": "2026-12-04T05:00:00Z"
+      },
+      "relationships": {
+        "base_token": {
+          "data": {
+            "id": "ZETAMint111111111111111111111111111111111111",
+            "type": "token"
+          }
+        },
+        "dex": {
+          "data": {
+            "id": "raydium",
+            "type": "dex"
+          }
+        }
+      }
+    },
+    {
+      "id": "ETAPool1111111111111111111111111111111111111",
+      "type": "pool",
+      "attributes": {
+        "name": "ETA / SOL",
+        "address": "ETAPool1111111111111111111111111111111111111",
+        "reserve_in_usd": "150000",
+        "fdv_usd": "700000",
+        "volume_usd": {
+          "h24": "110000"
+        },
+        "transactions": {
+          "h24": {
+            "buys": 400,
+            "sells": 300
+          }
+        },
+        "price_change_percentage": {
+          "h1": "1.0",
+          "h24": "5.0"
+        },
+        "pool_created_at": "2026-11-26T02:00:00Z"
+      },
+      "relationships": {
+        "base_token": {
+          "data": {
+            "id": "ETAMint111111111111111111111111111111111111",
+            "type": "token"
+          }
+        },
+        "dex": {
+          "data": {
+            "id": "raydium",
+            "type": "dex"
+          }
+        }
+      }
+    },
+    {
+      "id": "THETAPool1111111111111111111111111111111111111",
+      "type": "pool",
+      "attributes": {
+        "name": "THETA / SOL",
+        "address": "THETAPool1111111111111111111111111111111111111",
+        "reserve_in_usd": "12000",
+        "fdv_usd": "180000",
+        "volume_usd": {
+          "h24": "6000"
+        },
+        "transactions": {
+          "h24": {
+            "buys": 35,
+            "sells": 25
+          }
+        },
+        "price_change_percentage": {
+          "h1": "90.0",
+          "h24": "150.0"
+        },
+        "pool_created_at": "2026-12-01T22:00:00Z"
+      },
+      "relationships": {
+        "base_token": {
+          "data": {
+            "id": "THETAMint111111111111111111111111111111111111",
+            "type": "token"
+          }
+        },
+        "dex": {
+          "data": {
+            "id": "raydium",
+            "type": "dex"
+          }
+        }
+      }
+    }
+  ],
+  "included": [
+    {
+      "id": "ALPHAMint111111111111111111111111111111111111",
+      "type": "token",
+      "attributes": {
+        "address": "ALPHAMint111111111111111111111111111111111111",
+        "name": "ALPHA Token",
+        "symbol": "ALPHA"
+      }
+    },
+    {
+      "id": "BETAMint111111111111111111111111111111111111",
+      "type": "token",
+      "attributes": {
+        "address": "BETAMint111111111111111111111111111111111111",
+        "name": "BETA Token",
+        "symbol": "BETA"
+      }
+    },
+    {
+      "id": "GAMMAMint111111111111111111111111111111111111",
+      "type": "token",
+      "attributes": {
+        "address": "GAMMAMint111111111111111111111111111111111111",
+        "name": "GAMMA Token",
+        "symbol": "GAMMA"
+      }
+    },
+    {
+      "id": "DELTAMint111111111111111111111111111111111111",
+      "type": "token",
+      "attributes": {
+        "address": "DELTAMint111111111111111111111111111111111111",
+        "name": "DELTA Token",
+        "symbol": "DELTA"
+      }
+    },
+    {
+      "id": "EPSIMint111111111111111111111111111111111111",
+      "type": "token",
+      "attributes": {
+        "address": "EPSIMint111111111111111111111111111111111111",
+        "name": "EPSI Token",
+        "symbol": "EPSI"
+      }
+    },
+    {
+      "id": "ZETAMint111111111111111111111111111111111111",
+      "type": "token",
+      "attributes": {
+        "address": "ZETAMint111111111111111111111111111111111111",
+        "name": "ZETA Token",
+        "symbol": "ZETA"
+      }
+    },
+    {
+      "id": "ETAMint111111111111111111111111111111111111",
+      "type": "token",
+      "attributes": {
+        "address": "ETAMint111111111111111111111111111111111111",
+        "name": "ETA Token",
+        "symbol": "ETA"
+      }
+    },
+    {
+      "id": "THETAMint111111111111111111111111111111111111",
+      "type": "token",
+      "attributes": {
+        "address": "THETAMint111111111111111111111111111111111111",
+        "name": "THETA Token",
+        "symbol": "THETA"
+      }
+    },
+    {
+      "id": "raydium",
+      "type": "dex",
+      "attributes": {
+        "name": "Raydium"
+      }
+    }
+  ]
+}

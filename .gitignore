@@ -1,0 +1,12 @@
+# Secrets — never commit real keys
+.env
+*.env
+!.env.example
+
+# Runtime output
+out/
+__pycache__/
+*.pyc
+
+# Local tooling
+.venv/

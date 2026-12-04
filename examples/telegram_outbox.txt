@@ -1,0 +1,36 @@
+PoolSentry WATCH — ALPHA / SOL (Raydium)
+Score 93.31/100
+Liquidity $250,000.00 · 24h volume $180,000.00 · 900 txns/24h
+Pool age 6.0h · FDV $900,000.00 · 1h +12.40% · 24h +45.00%
+Mint authority: revoked · Freeze authority: revoked (verified on Solana)
+Pool: ALPHAPool1111111111111111111111111111111111111
+Token: ALPHAMint111111111111111111111111111111111111
+Data: CoinGecko API · Safety check: Solana RPC · Evidence: evidence.jsonl
+---
+PoolSentry WATCH — BETA / SOL (Raydium)
+Score 66.06/100
+Liquidity $45,000.00 · 24h volume $30,000.00 · 220 txns/24h
+Pool age 20.0h · FDV $400,000.00 · 1h -5.00% · 24h +20.00%
+Mint authority: revoked · Freeze authority: revoked (verified on Solana)
+Pool: BETAPool1111111111111111111111111111111111111
+Token: BETAMint111111111111111111111111111111111111
+Data: CoinGecko API · Safety check: Solana RPC · Evidence: evidence.jsonl
+---
+PoolSentry WATCH — ALPHA / SOL (Raydium)
+Score 93.31/100
+Liquidity $250,000.00 · 24h volume $180,000.00 · 900 txns/24h
+Pool age 6.0h · FDV $900,000.00 · 1h +12.40% · 24h +45.00%
+Mint authority: revoked · Freeze authority: revoked (verified on Solana)
+Pool: ALPHAPool1111111111111111111111111111111111111
+Token: ALPHAMint111111111111111111111111111111111111
+Data: CoinGecko API · Safety check: Solana RPC · Evidence: evidence.jsonl
+---
+PoolSentry WATCH — BETA / SOL (Raydium)
+Score 66.06/100
+Liquidity $45,000.00 · 24h volume $30,000.00 · 220 txns/24h
+Pool age 20.0h · FDV $400,000.00 · 1h -5.00% · 24h +20.00%
+Mint authority: revoked · Freeze authority: revoked (verified on Solana)
+Pool: BETAPool1111111111111111111111111111111111111
+Token: BETAMint111111111111111111111111111111111111
+Data: CoinGecko API · Safety check: Solana RPC · Evidence: evidence.jsonl
+---
