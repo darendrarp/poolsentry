@@ -75,3 +75,11 @@ Recording checklist: 1080p, terminal font large, no real API keys on screen, cap
 - [ ] Video ≤ 3:00, public link, no keys visible.
 - [ ] CoinGecko attribution present in README, brief, and alerts ("Data by CoinGecko API").
 - [ ] X handle field = @adtadt__; optional build-in-public post tagging @coingecko_api and @superteam.
+
+## Live run results (4 Dec 2026)
+
+Live run with the Analyst key, 4 Dec 2026 10:14 UTC: 20 new Solana pools screened,
+1 WATCH (JEW/SOL, PumpSwap, score 62.20/100, liquidity $17,280.52, 71 txns/24h,
+mint + freeze authority verified revoked on Solana), 0 LOW, 19 REJECT with reasons.
+Evidence: `demo-output/` in the repo (brief, evidence.jsonl, summary, screenshots).
+Video: poolsentry-demo.mp4 (upload pending — paste YouTube link here after upload).

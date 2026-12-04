@@ -115,13 +115,22 @@ Verdicts: `WATCH` (all rules pass, score ≥ 60), `LOW` (rules pass, score < 60)
 `REJECT` (any rule fails — always listed with the failing rule, threshold, and observed
 value).
 
+## Live run evidence (4 Dec 2026)
+
+A real live run with the CoinGecko Analyst API key (4 Dec 2026, 10:14 UTC) screened
+**20 brand-new Solana pools**: **1 WATCH** (JEW/SOL on PumpSwap, score 62.20/100 —
+liquidity $17,280.52, 71 txns/24h, mint + freeze authority verified revoked on Solana),
+0 LOW, **19 REJECT** (each with the failing rule, threshold, and observed value).
+Artifacts in `demo-output/`: `live-run-summary.json`, `brief.md`, `evidence.jsonl`,
+`index.html`, and `screenshots/` (live run, WATCH pool, rejections, Telegram alert).
+
 ## Screenshots
 
-- Daily brief (Watch section with score components): see `examples/brief.md`.
-- Telegram alert as delivered: see `examples/telegram_outbox.txt`.
-- Evidence record (one JSON object per decision): see `examples/evidence.jsonl`.
-- Rejection transparency: the "Rejected (with reasons)" section of `examples/brief.md`
-  shows every dropped pool with the exact rule it failed.
+- Live run summary: `demo-output/screenshots/1-live-run.png`
+- WATCH pool with score components: `demo-output/screenshots/2-watch.png`
+- Rejections with reasons: `demo-output/screenshots/3-rejected.png`
+- Telegram alert as delivered: `demo-output/screenshots/4-telegram-alert.png`
+- Daily brief (offline demo): `examples/brief.md`; evidence: `examples/evidence.jsonl`.
 
 ## Project layout
 

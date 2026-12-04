@@ -1,0 +1,14 @@
+{
+  "generated_at": "2026-12-04T10:14:34Z",
+  "pools_screened": 20,
+  "watch": 1,
+  "rejected": 19,
+  "watch_pools": [
+    {
+      "pool": "7akxqVG67R84NSDJuFit8TMtAJSeqxHVHMFX148Wg7JF",
+      "score": 62.2
+    }
+  ],
+  "data_source": "CoinGecko API (GET /onchain/networks/solana/new_pools)",
+  "safety_source": "Solana JSON-RPC getAccountInfo (SPL mint layout)"
+}

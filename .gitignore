@@ -10,3 +10,7 @@ __pycache__/
 
 # Local tooling
 .venv/
+live-out/
+video/*.mp4
+video/seg/
+video/vo/
